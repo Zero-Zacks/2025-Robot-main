@@ -1,0 +1,32 @@
+Black to ground for led
+Yellow to ground for switch
+Red gets resistor then to pin for led
+Blue to pin for switch
+
+--LED--
+L1 = 6
+L2 = 2
+L3 = 3
+L4 = 4
+barge = 17
+Left = 47
+Right = 45
+L1 Mode = 8
+Start Climbing = 9
+ForceElevator = 12
+
+--Button--
+L1 = 7
+L2 = 30
+L3 = 29
+L4 = 28
+barge = 32
+Algae eject = 38
+Coral eject = 39
+Left = 36
+Right = 35
+Algae toggle =40
+L1 Mode = 33
+Climber Deploy = 37
+Start Climbing = 34
+ForceElevator = 11
